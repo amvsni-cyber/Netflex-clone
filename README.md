@@ -32,7 +32,7 @@ Open **VS Code**, then open **Terminal → New Terminal**.
 Replace the example URL below with the actual HTTPS URL of this GitHub repository. You can copy the URL from the green **Code** button on GitHub.
 
 ```bash
-git clone https://github.com/YOUR_GITHUB_USERNAME/Netflix-clone-frontend.git
+git clone https://github.com/zelalembelay932/Netflix-clone-Group1.git
 ```
 
 Enter the cloned project folder:
