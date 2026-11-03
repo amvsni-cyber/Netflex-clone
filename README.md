@@ -2,26 +2,6 @@
 
 A collaborative Netflix-style frontend project built with **React**, **Vite**, and the **TMDB API**. Each team member is responsible for a specific component, and all changes must be submitted through a GitHub Pull Request targeting `main`.
 
-## Table of Contents
-
-- [Team Responsibilities](#team-responsibilities)
-- [Prerequisites](#prerequisites)
-- [1. Accept the GitHub Invitation](#1-accept-the-github-invitation)
-- [2. Install Git and Node.js](#2-install-git-and-nodejs)
-- [3. Clone the Repository](#3-clone-the-repository)
-- [4. Open the Project in VS Code](#4-open-the-project-in-vs-code)
-- [5. Install Project Dependencies](#5-install-project-dependencies)
-- [6. Configure the Environment File](#6-configure-the-environment-file)
-- [7. Run the Development Server](#7-run-the-development-server)
-- [8. Create Your Own Branch](#8-create-your-own-branch)
-- [9. Develop and Test Your Component](#9-develop-and-test-your-component)
-- [10. Commit and Push Your Changes](#10-commit-and-push-your-changes)
-- [11. Open a Pull Request](#11-open-a-pull-request)
-- [12. Update Your Branch with the Latest Main](#12-update-your-branch-with-the-latest-main)
-- [Useful Git Commands](#useful-git-commands)
-- [Common Problems](#common-problems)
-- [Team Rules](#team-rules)
-
 ## Team Responsibilities
 
 Work only on the component assigned to you. Contact the team leader before changing shared project files or another member's component.
