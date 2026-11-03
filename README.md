@@ -38,7 +38,7 @@ git clone https://github.com/zelalembelay932/Netflix-clone-Group1.git
 Enter the cloned project folder:
 
 ```bash
-cd Netflix-clone-frontend
+cd Netflix-clone-Group1
 ```
 
 > **Note:** The folder name after `cd` must match the folder created by your `git clone` command. If the repository has a different name, use that folder name instead.
